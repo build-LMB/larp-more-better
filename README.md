@@ -1,4 +1,4 @@
-# larp-more-better v0.5.0
+# larp-more-better v0.8.1
 
 **Audio Crackling Fixed.** Bounded audio decoder and DSP worker pools and higher mix thread priority keep audio playing under heavy CPU load. Windows execution-speed throttling no longer slows audio work when the game loses focus.
 
